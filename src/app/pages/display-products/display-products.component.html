@@ -1,0 +1,270 @@
+<div class="margin-container">
+
+  <!-- Dynamic Carousel -->
+  <div
+    *ngIf="carouselSlides.length > 0"
+    id="carouselExampleCaptions"
+    class="carousel slide carousel-container"
+  >
+    <div class="carousel-inner">
+      <div
+        *ngFor="let slide of carouselSlides; let i = index"
+        class="carousel-item green-sofa"
+        [class.active]="i === 0"
+      >
+        <video class="d-block w-100" autoplay muted loop playsinline>
+          <source [src]="slide.video" type="video/mp4" />
+        </video>
+
+        <div class="carousel-content">
+          <span *ngIf="slide.category" class="category">{{ slide.category }}</span>
+          <h1>{{ slide.heading }}</h1>
+          <p>{{ slide.description }}</p>
+          <button class="hero-btn">{{ slide.buttonText }}</button>
+        </div>
+      </div>
+    </div>
+
+    <button
+      class="carousel-control-prev"
+      type="button"
+      data-bs-target="#carouselExampleCaptions"
+      data-bs-slide="prev"
+    >
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Previous</span>
+    </button>
+    <button
+      class="carousel-control-next"
+      type="button"
+      data-bs-target="#carouselExampleCaptions"
+      data-bs-slide="next"
+    >
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Next</span>
+    </button>
+  </div>
+
+  <!-- Breadcrumb -->
+  <div class="my-3 border border-2 rounded mt-1 pt-3 ps-3 breadcrumb-container">
+    <div class="breadcrumb-wrapper">
+      <nav class="breadcrumb">
+        <a routerLink="/products/all">Products</a>
+        <span class="separator">/</span>
+        <span class="active" id="breadcrumb-hover">{{ categoryDisplayName }}</span>
+      </nav>
+    </div>
+  </div>
+
+  <!-- Filters + Products Grid -->
+  <div class="row g-4 sticky">
+    <section class="col-lg-3">
+      <div class="filter-box filter-container">
+        <h5>Filters</h5>
+
+        <div class="filter-group">
+          <h6>Price Range</h6>
+          <div class="form-check">
+            <button
+              class="btn btn-outline-secondary w-75 mb-2 filter-button"
+              [class.active]="minPrice === 0 && maxPrice === 5000"
+              (click)="filterByPrice(0, 5000)"
+            >
+              Under ₹5,000
+            </button>
+          </div>
+          <div class="form-check">
+            <button
+              class="btn btn-outline-secondary w-75 mb-2 filter-button"
+              [class.active]="minPrice === 5000 && maxPrice === 10000"
+              (click)="filterByPrice(5000, 10000)"
+            >
+              ₹5,000 - ₹10,000
+            </button>
+          </div>
+          <div class="form-check">
+            <button
+              class="btn btn-outline-secondary w-75 mb-2 filter-button"
+              [class.active]="minPrice === 10000 && maxPrice === 20000"
+              (click)="filterByPrice(10000, 20000)"
+            >
+              ₹10,000 - ₹20,000
+            </button>
+          </div>
+          <div class="form-check">
+            <button
+              class="btn btn-outline-secondary w-75 mb-2 filter-button"
+              [class.active]="minPrice === 20000 && maxPrice === 50000"
+              (click)="filterByPrice(20000, 50000)"
+            >
+              ₹20,000 - ₹50,000
+            </button>
+          </div>
+          <div class="form-check">
+            <button
+              class="btn btn-outline-secondary w-75 mb-2 filter-button"
+              [class.active]="minPrice === 50000 && maxPrice === 999999"
+              (click)="filterByPrice(50000, 999999)"
+            >
+              Above ₹50,000
+            </button>
+          </div>
+        </div>
+
+        <div class="filter-group">
+          <h6>Brand</h6>
+          <div class="form-check filter-option">
+            <button
+              class="btn btn-outline-secondary w-75 mb-2 filter-button"
+              [class.active]="selectedBrand === 'Urban Ladder'"
+              (click)="filterByBrand('Urban Ladder')"
+            >
+              Urban Ladder
+            </button>
+          </div>
+          <div class="form-check filter-option">
+            <button
+              class="btn btn-outline-secondary w-75 mb-2 filter-button"
+              [class.active]="selectedBrand === 'Pepperfry Exclusives'"
+              (click)="filterByBrand('Pepperfry Exclusives')"
+            >
+              Pepperfry Exclusives
+            </button>
+          </div>
+          <div class="form-check filter-option">
+            <button
+              class="btn btn-outline-secondary w-75 mb-2 filter-button"
+              [class.active]="selectedBrand === 'Wooden Street'"
+              (click)="filterByBrand('Wooden Street')"
+            >
+              Wooden Street
+            </button>
+          </div>
+          <div class="form-check">
+            <button
+              class="btn btn-outline-secondary w-75 mb-2 filter-button"
+              [class.active]="selectedBrand === 'Durian'"
+              (click)="filterByBrand('Durian')"
+            >
+              Durian
+            </button>
+          </div>
+          <div class="form-check">
+            <button
+              class="btn btn-outline-secondary w-75 mb-2 filter-button"
+              [class.active]="selectedBrand === 'Godrej Interio'"
+              (click)="filterByBrand('Godrej Interio')"
+            >
+              Godrej Interio
+            </button>
+          </div>
+          <div class="form-check">
+            <button
+              class="btn btn-outline-secondary w-75 mb-2 filter-button"
+              [class.active]="selectedBrand === 'Nilkamal'"
+              (click)="filterByBrand('Nilkamal')"
+            >
+              Nilkamal
+            </button>
+          </div>
+          <div class="form-check">
+            <button
+              class="btn btn-outline-secondary w-75 mb-2 filter-button"
+              [class.active]="selectedBrand === 'HomeTown'"
+              (click)="filterByBrand('HomeTown')"
+            >
+              HomeTown
+            </button>
+          </div>
+          <div class="form-check">
+            <button
+              class="btn btn-outline-secondary w-75 mb-2 filter-button"
+              [class.active]="selectedBrand === 'Royaloak'"
+              (click)="filterByBrand('Royaloak')"
+            >
+              Royaloak
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="col-lg-9">
+      <div
+        class="products-header d-flex justify-content-between align-items-center mb-4"
+      >
+        <span class="fw-semibold">
+          {{ products.length }} Products
+        </span>
+
+        <select
+          #sortSelect
+          class="form-select w-auto"
+          (change)="sortProducts(sortSelect.value)"
+        >
+          <option value="">Featured</option>
+          <option value="low">Price: Low to High</option>
+          <option value="high">Price: High to Low</option>
+        </select>
+        <button class="btn btn-secondary w-25" (click)="resetFilters()">
+          Reset Filters
+        </button>
+      </div>
+
+      <!-- No products found -->
+      <div *ngIf="products.length === 0" class="text-center py-5">
+        <i class="fa-solid fa-box-open fa-3x text-muted mb-3"></i>
+        <h5 class="text-muted">No products found</h5>
+        <p class="text-muted">Try adjusting your filters or browse all products.</p>
+        <button class="btn btn-outline-secondary" (click)="resetFilters()">
+          Clear All Filters
+        </button>
+      </div>
+
+      <!-- Product Cards -->
+      <div class="row gx-5 gy-5 mb-4">
+        <div
+          class="col-md-6 col-xl-4"
+          *ngFor="let product of products"
+        >
+          <div class="product-card">
+            <span class="discount">{{ product.discount }}% OFF</span>
+
+            <button class="wishlist" (click)="toggleWishlist(product)">
+              <i
+                class="fa-heart"
+                [ngClass]="{
+                  'fa-solid text-danger': product.inWishlist,
+                  'fa-regular': !product.inWishlist
+                }"
+              ></i>
+            </button>
+
+            <img [src]="product.image" [alt]="product.name" />
+
+            <div class="card-body">
+              <h6>{{ product.brand }}</h6>
+              <p>{{ product.name }}</p>
+
+              <div class="rating">
+                <i class="fa-solid fa-star"></i>
+                {{ product.rating }}
+                <span>({{ product.ratingCount }} Ratings)</span>
+              </div>
+
+              <div class="price">
+                ₹{{ product.price | number }}
+                <span>₹{{ product.originalPrice | number }}</span>
+              </div>
+
+              <button class="btn add-cart" (click)="addToCart(product)">
+                <i class="fa-solid fa-cart-shopping"></i>
+                Add to Cart
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+</div>

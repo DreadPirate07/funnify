@@ -1,0 +1,154 @@
+/* ===== PAGE WRAPPER ===== */
+
+.wishlist-page {
+  background: #f8f9fa;
+  min-height: 100vh;
+  margin-top: 80px;
+}
+
+.wishlist-title {
+  font-weight: 600;
+}
+
+/* ===== PRODUCT CARD ===== */
+
+.product-card {
+  background: #ffffff;
+  border-radius: 14px;
+  overflow: hidden;
+  position: relative;
+  transition: all 0.3s ease;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.product-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+}
+
+/* ===== IMAGE FIX ===== */
+
+.product-card img {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+  display: block;
+}
+
+/* ===== DISCOUNT BADGE ===== */
+
+.discount {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  background: #e53935;
+  color: #fff;
+  padding: 5px 10px;
+  font-size: 12px;
+  border-radius: 8px;
+}
+
+/* ===== HEART BUTTON ===== */
+
+.wishlist-btn {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: none;
+  background: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: transform 0.2s ease;
+}
+
+.wishlist-btn:hover {
+  transform: scale(1.15);
+}
+
+.wishlist-btn i {
+  font-size: 16px;
+}
+
+/* ===== CARD BODY ===== */
+
+.product-card .card-body {
+  padding: 15px;
+  text-align: center;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.product-card h6 {
+  font-size: 16px;
+  font-weight: 600;
+  color: #e3732d;
+  margin-bottom: 6px;
+}
+
+.product-card p {
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+/* ===== RATING ===== */
+
+.rating {
+  font-size: 13px;
+  color: #f5a623;
+  margin-bottom: 8px;
+}
+
+.rating span {
+  color: #777;
+  font-size: 12px;
+}
+
+/* ===== PRICE ===== */
+
+.price {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.price span {
+  text-decoration: line-through;
+  font-size: 13px;
+  color: #888;
+  margin-left: 6px;
+}
+
+/* ===== ADD TO CART ===== */
+
+.add-cart {
+  background: #e3732d;
+  color: #fff;
+  border-radius: 8px;
+  padding: 10px;
+  font-weight: 600;
+  border: none;
+  width: 100%;
+  transition: background 0.2s ease;
+}
+
+.add-cart:hover {
+  background: #c86124;
+}
+
+/* ===== EMPTY STATE ===== */
+
+.empty-state {
+  background: #fff;
+  border-radius: 12px;
+  padding: 40px;
+}

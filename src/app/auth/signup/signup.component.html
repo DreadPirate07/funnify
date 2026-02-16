@@ -1,0 +1,144 @@
+<div class="container-fluid vh-100">
+  <div class="row h-100">
+
+    <div class="col-lg-6 d-none d-lg-flex align-items-center justify-content-center img-container">
+      <div class="text-white px-5">
+        <h1 class="brand fw-bold">Join FurniFy</h1>
+        <p class="fs-5">
+          Create an account to get exclusive deals and
+          personalized recommendations
+        </p>
+      </div>
+    </div>
+
+    <div class="col-lg-6 d-flex align-items-center justify-content-center">
+      <div class="signup-card p-4">
+
+        <h2 class="brand text-center mb-2">
+          Furni<span class="text-orange">Fy</span>
+        </h2>
+
+        <p class="text-center text-muted mb-4">
+          Welcome! Create account to start shopping.
+        </p>
+
+        <form [formGroup]="signupForm" (ngSubmit)="onSubmit()">
+
+
+          <div class="mb-3">
+            <label class="form-label">Full Name</label>
+            <div class="input-group">
+              <span class="input-group-text">
+                <i class="bi bi-person"></i>
+              </span>
+            <input 
+              type="text" 
+              class="form-control" 
+              placeholder="Enter your name" 
+              formControlName="fullName">
+              </div>
+
+            <div class="text-danger" *ngIf="signupForm.get('fullName')?.invalid && signupForm.get('fullName')?.touched">
+              Please enter your full name.
+            </div>
+          </div>
+
+
+          <div class="mb-3">
+            <label class="form-label">Email</label>
+            <div class="input-group">
+              <span class="input-group-text">
+                <i class="bi bi-envelope"></i>
+              </span>
+            
+            <input 
+              type="email" 
+              class="form-control" 
+              placeholder="Enter your email" 
+              formControlName="email">
+              </div>
+
+            <div class="text-danger" *ngIf="signupForm.get('email')?.invalid && signupForm.get('email')?.touched">
+              Please enter a valid email.
+            </div>
+          </div>
+
+
+          <div class="mb-3">
+            <label class="form-label">Phone</label>
+            <div class="input-group">
+              <span class="input-group-text">
+                <i class="bi bi-telephone"></i>
+              </span>
+         
+            <input 
+              type="tel" 
+              class="form-control" 
+              placeholder="Enter phone number" 
+              formControlName="phone">
+              </div>
+
+            <div class="text-danger" *ngIf="signupForm.get('phone')?.invalid && signupForm.get('phone')?.touched">
+              Enter a valid 10-digit phone number.
+            </div>
+          </div>
+
+
+          <div class="mb-3">
+            <label class="form-label">Password</label>
+            <div class="input-group">
+              <span class="input-group-text">
+                <i class="bi bi-lock"></i>
+              </span>
+           
+            <input 
+              type="password" 
+              class="form-control" 
+              placeholder="Enter password" 
+              formControlName="password">
+               </div>
+
+            <div class="text-danger" *ngIf="signupForm.get('password')?.invalid && signupForm.get('password')?.touched">
+              Password must be at least 6 characters.
+            </div>
+          </div>
+
+
+          <div class="mb-3">
+            <label class="form-label">Confirm Password</label>
+            <div class="input-group">
+              <span class="input-group-text">
+                <i class="bi bi-lock"></i>
+              </span>
+            
+            <input 
+              type="password" 
+              class="form-control" 
+              placeholder="Confirm password"
+              formControlName="confirmPassword">
+              </div>
+          </div>
+
+
+          <div class="form-check mb-3">
+            <input type="checkbox" class="form-check-input" formControlName="terms">
+            <label class="form-check-label">
+              I agree to Terms & Conditions
+            </label>
+          </div>
+
+          <button type="submit" class="btn btn-create w-100 py-2 mb-3" [disabled]="signupForm.invalid">
+            Create Account
+          </button>
+
+          <p class="text-center">
+            Already have an account?
+            <a routerLink="/login" class="login-link">Login</a>
+          </p>
+
+        </form>
+      </div>
+    </div>
+
+  </div>
+</div>

@@ -1,0 +1,126 @@
+
+/* -------------footer---------------- */
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul {
+  list-style: none;
+}
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+.footer {
+  background-color: #262626;
+  color: #d1d5db;
+  padding: 50px 0 20px;
+}
+.footer .newsletter {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 40px;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+.footer .newsletter__text {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+.footer .newsletter__text i {
+  font-size: 2rem;
+  color: #e3732d;
+}
+.footer .newsletter__text h4 {
+  color: white;
+  margin-bottom: 2px;
+}
+.footer .newsletter__text p {
+  font-size: 0.9rem;
+}
+.footer .newsletter__form {
+  display: flex;
+  gap: 10px;
+}
+.footer .newsletter__form input {
+  padding: 10px 15px;
+  border-radius: 4px;
+  border: 1px solid #444;
+  background: #333;
+  color: white;
+  width: 300px;
+}
+.footer .newsletter__form button {
+  padding: 10px 20px;
+  background-color: #e3732d;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: 600;
+}
+.footer .newsletter__form button:hover {
+  background-color: #c15817;
+}
+.footer__divider {
+  border: 0;
+  border-top: 1px solid #444;
+  margin-bottom: 40px;
+}
+.footer__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+  margin-bottom: 40px;
+}
+.footer__links .footer__col {
+  flex: 1;
+  min-width: 200px;
+}
+.footer__links .footer__col h3 {
+  color: white;
+  margin-bottom: 20px;
+  font-size: 1.1rem;
+}
+.footer__links .footer__col p {
+  font-size: 0.9rem;
+  color: #9ca3af;
+}
+.footer__links .footer__col ul li {
+  margin-left: -24px;
+  margin-bottom: 10px;
+}
+.footer__links .footer__col ul li a:hover {
+  color: #e3732d;
+}
+.footer__links .footer__col .social-icons {
+  margin-top: 20px;
+  display: flex;
+  gap: 15px;
+}
+.footer__links .footer__col .social-icons a {
+  width: 35px;
+  height: 35px;
+  background: #333;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: 0.3s;
+}
+.footer__links .footer__col .social-icons a:hover {
+  background: #e3732d;
+  color: #000;
+}
+.footer__bottom {
+  border-top: 1px solid #333;
+  padding-top: 20px;
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.85rem;
+  color: #6b7280;
+}
+

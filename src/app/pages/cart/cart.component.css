@@ -1,0 +1,163 @@
+
+.cart-wrapper {
+  max-width: 1200px;
+  margin: 40px auto;
+  margin-top: 73.8px;
+}
+
+.cart-title {
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 32px;
+  margin-bottom: 30px;
+}
+.cart-title span {
+  color: #e3732d;
+}
+
+/* ========== BOXES ========== */
+.cart-box,
+.summary-box {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 16px;
+  padding: 20px;
+}
+
+/* ========== CART ITEM ========== */
+.cart-item {
+  display: flex;
+  gap: 12px;
+  padding: 10px 12px;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  margin-bottom: 12px;
+}
+
+.cart-item img {
+  width: 90px;
+  height: 90px;
+  border-radius: 12px;
+  object-fit: cover;
+}
+
+.item-title {
+  font-weight: 600;
+}
+
+.item-price {
+  font-weight: 600;
+  color: #e3732d;
+}
+
+/* ========== QUANTITY ========== */
+.qty-box {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 6px;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  width: 110px;
+  justify-content: space-between;
+}
+
+.qty-btn {
+  border: none;
+  background: none;
+  font-size: 16px;
+  line-height: 1;
+  color: #e3732d;
+  cursor: pointer;
+}
+
+/* ========== SUMMARY ========== */
+.summary-row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+  color: #6b7280;
+}
+
+.summary-row strong {
+  color: #e3732d;
+}
+
+.summary-total {
+  border-top: 1px solid #e5e7eb;
+  padding-top: 12px;
+  font-weight: 700;
+  color: #1f2937;
+}
+
+.summary-box h5 span {
+  color: #e3732d;
+}
+
+/* ========== BUTTONS ========== */
+.btn-orange {
+  background: #e3732d;
+  color: #ffffff;
+  border-radius: 12px;
+  padding: 12px;
+  font-weight: 600;
+  border: none;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+.btn-orange:hover {
+  background-color: #c15817;
+  color: #ffffff;
+}
+
+.btn-outline-orange {
+  border: 1px solid #e3732d;
+  color: #e3732d;
+  border-radius: 12px;
+  padding: 10px;
+  background: transparent;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+.btn-outline-orange:hover {
+  background-color: #e3732d;
+  color: #ffffff;
+}
+
+/* ========= DELETE BUTTON ========= */
+.delete-btn {
+  background: transparent;
+  border: none;
+  color: #6b7280;
+  font-size: 18px;
+  cursor: pointer;
+  padding: 4px;
+}
+.delete-btn:hover {
+  color: #e3732d;
+}
+
+.qty-controls {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.qty-btn {
+  border: 1px solid #e5e7eb;
+  background: #ffffff;
+  width: 32px;
+  height: 32px;
+  border-radius: 6px;
+  font-weight: 600;
+  color: #1f2937;
+}
+.qty-btn:hover {
+  background: #f9f9f9;
+}
+
+/* ========== PAYMENT ========== */
+.payment span {
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 6px 12px;
+  font-size: 14px;
+  color: #6b7280;
+}

@@ -1,0 +1,124 @@
+@import "bootstrap-icons/font/bootstrap-icons.css";
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap");
+
+.brand {
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: bold;
+  font-size: 40px;
+}
+
+.input-group-text {
+  background: #ffffff;
+  cursor: pointer;
+}
+
+
+.login-box {
+  background: transparent; 
+  margin-left: 90px; 
+  margin-right: 90px;
+  padding: 0;                
+  box-shadow: none;          
+  border-radius: 0;        
+  width: 150%;
+}
+
+.login-box form {
+  padding: 10px 0;
+}
+
+.form-control {
+  background-color: #ffffff;
+  border: 1px solid #ddd;
+}
+
+.form-control:focus {
+  border-color: #fa5e28;
+  box-shadow: 0 0 0 0.15rem rgba(250, 94, 40, 0.25);
+}
+
+
+.btn-login {
+  background-color: rgba(250, 94, 40, 0.95);
+  color: #ffffff;
+  border: 2px solid rgba(250, 94, 40, 0.95);
+  padding: 12px;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: all 0.25s ease;
+}
+
+.btn-login:hover {
+  background-color: #e66b2d;
+  border-color: #e66b2d;
+  color: #ffffff;
+  transform: translateY(-1px);
+  box-shadow: 0 6px 16px rgba(250, 94, 40, 0.25);
+}
+
+.forgot {
+  color: #fa6028;
+}
+
+.img-container {
+  background-image: linear-gradient(rgba(250, 94, 40, 0.7), rgba(250, 94, 40, 0.7)), url("https://images.unsplash.com/photo-1556912173-3bb406ef7e77?w=1200&h=1200&fit=crop");
+  background-size: cover;
+  background-position: center;
+}
+
+.divider {
+  display: flex;
+  align-items: center;
+  text-align: center;
+  color: #888;
+  margin: 20px 0;
+  font-size: 14px;
+}
+
+.divider::before,
+.divider::after {
+  content: "";
+  flex: 1;
+  border-bottom: 1px solid #ddd;
+}
+
+.divider::before {
+  margin-right: 10px;
+}
+
+.divider::after {
+  margin-left: 10px;
+}
+
+
+.social {
+  border-color: black;
+}
+
+.social:hover {
+  border-color: #fa6028;
+  color: #fa6028;
+}
+
+.text-orange {
+  color: #fa6028;
+}
+
+.signup-link {
+  color: #fa6028;
+  text-decoration: none;
+}
+
+.index-link {
+  color: #fa6028;
+  text-decoration: none;
+}
+
+.signup-link:hover {
+  text-decoration: underline;
+}
+
+.overlay-content {
+  max-width: 500px;
+}
+

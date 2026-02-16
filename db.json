@@ -1,0 +1,950 @@
+{
+  "users": [
+    {
+      "id": "86ac",
+      "fullName": "lavanya",
+      "email": "lavanya@gmail.com",
+      "phone": "9876543219",
+      "password": "lavanya",
+      "confirmPassword": "lavanya",
+      "terms": true,
+      "createdAt": "2026-02-15T10:47:54.446Z"
+    },
+    {
+      "id": "817a",
+      "fullName": "bhanu",
+      "email": "bhanu@gmail.com",
+      "phone": "9876545632",
+      "password": "bhanut",
+      "confirmPassword": "bhanus",
+      "terms": true,
+      "createdAt": "2026-02-15T10:48:44.775Z"
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "brand": "Urban Ladder",
+      "name": "L-Shape Sofa with Premium Fabric",
+      "category": "Living Room",
+      "rating": 4.5,
+      "ratingCount": 234,
+      "price": 34999,
+      "originalPrice": 49999,
+      "discount": 30,
+      "image": "https://images.unsplash.com/photo-1759722668253-1767030ad9b2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxtb2Rlcm4lMjBzb2ZhJTIwbGl2aW5nJTIwcm9vbXxlbnwxfHx8fDE3NjYxMTg3MTB8MA&ixlib=rb-4.1.0&q=80&w=1080"
+    },
+    {
+      "id": 2,
+      "brand": "Pepperfry",
+      "name": "Exclusive 3 - Seater Velvet Sofa",
+      "category": "Living Room",
+      "rating": 4.6,
+      "ratingCount": 189,
+      "price": 28999,
+      "originalPrice": 39999,
+      "discount": 28,
+      "image": "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=1080&h=1080&fit=crop"
+    },
+    {
+      "id": 3,
+      "brand": "Wooden Street",
+      "name": "Coffee Table with Glass Top",
+      "category": "Living Room",
+      "rating": 4.2,
+      "ratingCount": 98,
+      "price": 5999,
+      "originalPrice": 8999,
+      "discount": 33,
+      "image": "https://images.unsplash.com/photo-1642657547271-722df15ce6d6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxjb2ZmZWUlMjB0YWJsZSUyMG1vZGVybnxlbnwxfHx8fDE3NjYwNjg5NDh8MA&ixlib=rb-4.1.0&q=80&w=1080"
+    },
+    {
+      "id": 4,
+      "brand": "Durian",
+      "name": "Comfortable Armchair with Ottoman",
+      "category": "Living Room",
+      "rating": 4.6,
+      "ratingCount": 176,
+      "price": 12999,
+      "originalPrice": 17999,
+      "discount": 33,
+      "image": "https://images.unsplash.com/photo-1631100615870-5fc6fd27ca6f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxhcm1jaGFpciUyMGNvbWZvcnRhYmxlfGVufDF8fHx8MTc2NjE0NDAzNXww&ixlib=rb-4.1.0&q=80&w=1080"
+    },
+    {
+      "id": 5,
+      "brand": "Urban Ladder",
+      "name": "Modern TV Unit with Storage - Walnut Finish",
+      "category": "Living Room",
+      "rating": 4.4,
+      "ratingCount": 142,
+      "price": 16999,
+      "originalPrice": 24999,
+      "discount": 33,
+      "image": "https://images.unsplash.com/photo-1760155089939-1c9d2a45c0e8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHx0diUyMHVuaXQlMjBlbnRlcnRhaW5tZW50fGVufDF8fHx8MTc2NjE0NDAzNXww&ixlib=rb-4.1.0&q=80&w=1080"
+    },
+    {
+      "id": 6,
+      "brand": "Godrej Interio",
+      "name": "Fabric Recliner Sofa - Grey",
+      "category": "Living Room",
+      "rating": 4.7,
+      "ratingCount": 267,
+      "price": 42999,
+      "originalPrice": 59999,
+      "discount": 33,
+      "image": "https://images.unsplash.com/photo-1540574163026-643ea20ade25?w=1080&h=1080&fit=crop"
+    },
+    {
+      "id": 7,
+      "brand": "Nilkamal",
+      "name": "Wooden Center Table with Shelf",
+      "category": "Living Room",
+      "rating": 4.1,
+      "ratingCount": 87,
+      "price": 4999,
+      "originalPrice": 7999,
+      "discount": 33,
+      "image": "https://images.unsplash.com/photo-1532372576444-dda954194ad0?w=1080&h=1080&fit=crop"
+    },
+    {
+      "id": 8,
+      "brand": "HomeTown",
+      "name": "Premium Sectional Sofa Set - Beige",
+      "category": "Living Room",
+      "rating": 4.8,
+      "ratingCount": 312,
+      "price": 54999,
+      "originalPrice": 79999,
+      "discount": 33,
+      "image": "https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?w=1080&h=1080&fit=crop"
+    },
+    {
+      "id": 9,
+      "brand": "Urban Ladder",
+      "name": "Outdoor Patio Sofa Set - 4 Seater",
+      "category": "Outdoor",
+      "rating": 4.5,
+      "ratingCount": 189,
+      "price": 32999,
+      "originalPrice": 44999,
+      "discount": 27,
+      "image": "https://images.unsplash.com/photo-1560990883-9b76fec399a9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxvdXRkb29yJTIwcGF0aW8lMjBmdXJuaXR1cmV8ZW58MXx8fHwxNzY2MTI1MTc1fDA&ixlib=rb-4.1.0&q=80&w=1080"
+    },
+    {
+      "id": 10,
+      "brand": "Wooden Street",
+      "name": "Rattan Garden Furniture Set",
+      "category": "Outdoor",
+      "rating": 4.6,
+      "ratingCount": 234,
+      "price": 28999,
+      "originalPrice": 39999,
+      "discount": 28,
+      "image": "https://images.unsplash.com/photo-1600210491369-e753d80a41f3?w=1080&h=1080&fit=crop"
+    },
+    {
+      "id": 11,
+      "brand": "Pepperfry",
+      "name": "Exclusive Swing Chair with Stand",
+      "category": "Outdoor",
+      "rating": 4.2,
+      "ratingCount": 98,
+      "price": 5999,
+      "originalPrice": 8999,
+      "discount": 30,
+      "image": "../../images/outdoor_swing.png"
+    },
+    {
+      "id": 12,
+      "brand": "Durian",
+      "name": "Outdoor Dining Table - Weather Resistant",
+      "category": "Outdoor",
+      "rating": 4.4,
+      "ratingCount": 167,
+      "price": 21999,
+      "originalPrice": 29999,
+      "discount": 27,
+      "image": "https://images.unsplash.com/photo-1600494603989-9650cf6ddd3d?w=1080&h=1080&fit=crop"
+    },
+    {
+      "id": 13,
+      "brand": "Godrej Interio",
+      "name": "Garden Bench - Teak Wood",
+      "category": "Outdoor",
+      "rating": 4.5,
+      "ratingCount": 198,
+      "price": 12999,
+      "originalPrice": 17999,
+      "discount": 28,
+      "image": "../../images/gardenbench.png"
+    },
+    {
+      "id": 14,
+      "brand": "HomeTown",
+      "name": "Folding Garden Table",
+      "category": "Outdoor",
+      "rating": 4.3,
+      "ratingCount": 176,
+      "price": 6999,
+      "originalPrice": 9999,
+      "discount": 30,
+      "image": "../../images/foldingarden_table.jpg"
+    },
+    {
+      "id": 15,
+      "brand": "Nilkamal",
+      "name": "Plastic Outdoor Chair Set of 2",
+      "category": "Outdoor",
+      "rating": 4.2,
+      "ratingCount": 145,
+      "price": 4999,
+      "originalPrice": 7999,
+      "discount": 38,
+      "image": "../../images/plasticchair_outdoor.jpg"
+    },
+    {
+      "id": 16,
+      "brand": "Royaloak",
+      "name": "Outdoor Lounge Chair with Cushion",
+      "category": "Outdoor",
+      "rating": 4.6,
+      "ratingCount": 223,
+      "price": 15999,
+      "originalPrice": 22999,
+      "discount": 35,
+      "image": "../../images/loungechair.png"
+    },
+    {
+      "id": 17,
+      "brand": "Urban Ladder",
+      "name": "Ergonomic Office Chair with Lumbar Support",
+      "category": "Office",
+      "rating": 4.4,
+      "ratingCount": 567,
+      "price": 8999,
+      "originalPrice": 14999,
+      "discount": 30,
+      "image": "https://images.unsplash.com/photo-1637762646936-29b68cd6670d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxvZmZpY2UlMjBjaGFpciUyMGRlc2t8ZW58MXx8fHwxNzY2MDg3MDkyfDA&ixlib=rb-4.1.0&q=80&w=1080"
+    },
+    {
+      "id": 18,
+      "brand": "Wooden Street",
+      "name": "Exclusive Office Desk - L-Shaped",
+      "category": "Office",
+      "rating": 4.6,
+      "ratingCount": 298,
+      "price": 18999,
+      "originalPrice": 26999,
+      "discount": 28,
+      "image": "https://images.unsplash.com/photo-1611269154421-4e27233ac5c7?w=1080&h=1080&fit=crop"
+    },
+    {
+      "id": 19,
+      "brand": "Pepperfry",
+      "name": "Exclusives Conference Table - 8 Seater",
+      "category": "Office",
+      "rating": 4.7,
+      "ratingCount": 189,
+      "price": 42999,
+      "originalPrice": 59999,
+      "discount": 33,
+      "image": "https://images.unsplash.com/photo-1593062096033-9a26b09da705?w=1080&h=1080&fit=crop"
+    },
+    {
+      "id": 20,
+      "brand": "Durian",
+      "name": "Mesh Back Office Chair - Black",
+      "category": "Office",
+      "rating": 4.3,
+      "ratingCount": 423,
+      "price": 6999,
+      "originalPrice": 9999,
+      "discount": 33,
+      "image": "https://images.unsplash.com/photo-1462826303086-329426d1aef5?w=1080&h=1080&fit=crop"
+    },
+    {
+      "id": 21,
+      "brand": "Godrej Interio",
+      "name": "Filing Cabinet with 4 Drawers",
+      "category": "Office",
+      "rating": 4.5,
+      "ratingCount": 234,
+      "price": 11999,
+      "originalPrice": 16999,
+      "discount": 33,
+      "image": "https://images.unsplash.com/photo-1760155089939-1c9d2a45c0e8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHx0diUyMHVuaXQlMjBlbnRlcnRhaW5tZW50fGVufDF8fHx8MTc2NjE0NDAzNXww&ixlib=rb-4.1.0&q=80&w=1080"
+    },
+    {
+      "id": 22,
+      "brand": "Nilkamal",
+      "name": "Office Workstation Table",
+      "category": "Office",
+      "rating": 4.2,
+      "ratingCount": 178,
+      "price": 9999,
+      "originalPrice": 14999,
+      "discount": 33,
+      "image": "https://images.unsplash.com/photo-1580480055273-228ff5388ef8?w=1080&h=1080&fit=crop"
+    },
+    {
+      "id": 23,
+      "brand": "HomeTown",
+      "name": "Standing Desk with Height Adjustment",
+      "category": "Office",
+      "rating": 4.6,
+      "ratingCount": 312,
+      "price": 15999,
+      "originalPrice": 22999,
+      "discount": 33,
+      "image": "https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=1080&h=1080&fit=crop"
+    },
+    {
+      "id": 24,
+      "brand": "Royaloak",
+      "name": "Visitor Chair Set of 2",
+      "category": "Office",
+      "rating": 4.4,
+      "ratingCount": 267,
+      "price": 7999,
+      "originalPrice": 11999,
+      "discount": 33,
+      "image": "../../images/visitorchair_office.jpg"
+    },
+    {
+      "id": 25,
+      "brand": "Wooden Street",
+      "name": "King Size Bed with Storage",
+      "category": "Bedroom",
+      "rating": 4.6,
+      "ratingCount": 312,
+      "price": 32999,
+      "originalPrice": 44999,
+      "discount": 27,
+      "image": "https://images.unsplash.com/photo-1680503146454-04ac81a63550?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxiZWRyb29tJTIwZnVybml0dXJlJTIwYmVkfGVufDF8fHx8MTc2NjEyMTY1MXww&ixlib=rb-4.1.0&q=80&w=1080"
+    },
+    {
+      "id": 26,
+      "brand": "Urban Ladder",
+      "name": "Queen Size Upholstered Bed - Grey",
+      "category": "Bedroom",
+      "rating": 4.5,
+      "ratingCount": 245,
+      "price": 28999,
+      "originalPrice": 39999,
+      "discount": 28,
+      "image": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?w=1080&h=1080&fit=crop"
+    },
+    {
+      "id": 27,
+      "brand": "Pepperfry Exclusives",
+      "name": "3-Door Wardrobe with Mirror",
+      "category": "Bedroom",
+      "rating": 4.5,
+      "ratingCount": 221,
+      "price": 18999,
+      "originalPrice": 24999,
+      "discount": 24,
+      "image": "https://images.unsplash.com/photo-1630699144552-b2b60b277b75?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHx3YXJkcm9iZSUyMGNsb3NldHxlbnwxfHx8fDE3NjYwODgwNzZ8MA&ixlib=rb-4.1.0&q=80&w=1080"
+    },
+    {
+      "id": 28,
+      "brand": "Durian",
+      "name": "Wooden Bedside Table Set of 2",
+      "category": "Bedroom",
+      "rating": 4.3,
+      "ratingCount": 156,
+      "price": 7999,
+      "originalPrice": 11999,
+      "discount": 33,
+      "image": "https://images.durian.in/Durian/durian/product/800x800/531341745315562.jpg?tr=w-439,pr-true,f-auto"
+    },
+    {
+      "id": 29,
+      "brand": "Godrej Interio",
+      "name": "King Size Mattress - Memory Foam",
+      "category": "Bedroom",
+      "rating": 4.7,
+      "ratingCount": 423,
+      "price": 24999,
+      "originalPrice": 34999,
+      "discount": 29,
+      "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcRwiYWCmhNnyn0k9HapvSRpZqRiuPX59-u2Di1Mx44U3GVN1sHMPi5KlMFSR5GjSHTrRBwFqN4_6nftsT6F_E-e0Pdcdmow"
+    },
+    {
+      "id": 30,
+      "brand": "Royaloak",
+      "name": "Engineered Wood Chest of Drawers",
+      "category": "Bedroom",
+      "rating": 4.4,
+      "ratingCount": 198,
+      "price": 12999,
+      "originalPrice": 18999,
+      "discount": 32,
+      "image": "https://ik.imagekit.io/2xkwa8s1i/img/npl_modified_images/WCODCNTR4DWM/WCODCNTR4DWM_LS_1.jpg?tr=w-3840"
+    },
+    {
+      "id": 31,
+      "brand": "Nilkamal",
+      "name": "Single Bed with Headboard Storage",
+      "category": "Bedroom",
+      "rating": 4.2,
+      "ratingCount": 134,
+      "price": 14999,
+      "originalPrice": 19999,
+      "discount": 25,
+      "image": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcRd4E0uDMFyTHSrIT6EOP-Y12c0MNvw19Ypsnxeiu-89vl1mc5cS355j15xdSjQJx9eqxjw6rJdmmlQygUJJdQ-cmDOi3vcqBxYpZmkhiWn"
+    },
+    {
+      "id": 32,
+      "brand": "HomeTown",
+      "name": "4-Door Sliding Wardrobe - Wenge",
+      "category": "Bedroom",
+      "rating": 4.6,
+      "ratingCount": 289,
+      "price": 35999,
+      "originalPrice": 49999,
+      "discount": 28,
+      "image": "https://m.media-amazon.com/images/I/61FM-FwXAfL._AC_UF894,1000_QL80_.jpg"
+    },
+    {
+      "id": 33,
+      "brand": "Wooden Street",
+      "name": "Dining Table Set - 6 Seater",
+      "category": "Dining Room",
+      "rating": 4.7,
+      "ratingCount": 189,
+      "price": 28999,
+      "originalPrice": 39999,
+      "discount": 28,
+      "image": "https://images.unsplash.com/photo-1758977403438-1b8546560d31?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHx3b29kZW4lMjBkaW5pbmclMjB0YWJsZXxlbnwxfHx8fDE3NjYwNDkyNDh8MA&ixlib=rb-4.1.0&q=80&w=1080"
+    },
+    {
+      "id": 34,
+      "brand": "Urban Ladder",
+      "name": "4-Seater Glass Top Dining Set",
+      "category": "Dining Room",
+      "rating": 4.5,
+      "ratingCount": 167,
+      "price": 18999,
+      "originalPrice": 26999,
+      "discount": 30,
+      "image": "https://images.unsplash.com/photo-1617806118233-18e1de247200?w=1080&h=1080&fit=crop"
+    },
+    {
+      "id": 35,
+      "brand": "Pepperfry Exclusives",
+      "name": "Marble Top Dining Table",
+      "category": "Dining Room",
+      "rating": 4.8,
+      "ratingCount": 234,
+      "price": 18999,
+      "originalPrice": 24999,
+      "discount": 28,
+      "image": "https://images.unsplash.com/photo-1615066390971-03e4e1c36ddf?w=1080&h=1080&fit=crop"
+    },
+    {
+      "id": 36,
+      "brand": "Durian",
+      "name": "Wooden Dining Chairs Set of 4",
+      "category": "Dining Room",
+      "rating": 4.4,
+      "ratingCount": 145,
+      "price": 12999,
+      "originalPrice": 17999,
+      "discount": 28,
+      "image": "https://images.unsplash.com/photo-1503602642458-232111445657?w=1080&h=1080&fit=crop"
+    },
+    {
+      "id": 37,
+      "brand": "Godrej Interio",
+      "name": "Crockery Cabinet - Walnut",
+      "category": "Dining Room",
+      "rating": 4.3,
+      "ratingCount": 98,
+      "price": 15999,
+      "originalPrice": 22999,
+      "discount": 30,
+      "image": "https://images.unsplash.com/photo-1595515106969-1ce29566ff1c?w=1080&h=1080&fit=crop"
+    },
+    {
+      "id": 38,
+      "brand": "Nilkamal",
+      "name": "Bar Cabinet with Wine Storage",
+      "category": "Dining Room",
+      "rating": 4.6,
+      "ratingCount": 176,
+      "price": 21999,
+      "originalPrice": 31999,
+      "discount": 31,
+      "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcQgG2drG7ALYM57tufpA_97D3oYdugcDYrBHJi19sOVx-KN-DypMrS3NY-MSBc7UzyfSr7ZAcjWRnkzbG_XIuZ0AzvAEC6xbZYBZCtgHv7_WXm5zCHTFrGs"
+    },
+    {
+      "id": 39,
+      "brand": "HomeTown",
+      "name": "Extendable Dining Table - 8 Seater",
+      "category": "Dining Room",
+      "rating": 4.7,
+      "ratingCount": 212,
+      "price": 38999,
+      "originalPrice": 54999,
+      "discount": 29,
+      "image": "https://images.unsplash.com/photo-1606744824163-985d376605aa?w=1080&h=1080&fit=crop"
+    },
+    {
+      "id": 40,
+      "brand": "Royaloak",
+      "name": "Cushioned Dining Chairs Set of 6",
+      "category": "Dining Room",
+      "rating": 4.5,
+      "ratingCount": 189,
+      "price": 16999,
+      "originalPrice": 23999,
+      "discount": 28,
+      "image": "https://images.unsplash.com/photo-1551298370-9d3d53740c72?w=1080&h=1080&fit=crop"
+    },
+    {
+      "id": 41,
+      "brand": "Wooden Street",
+      "name": "Study Table with Drawers - Walnut",
+      "category": "Study Room",
+      "rating": 4.6,
+      "ratingCount": 267,
+      "price": 8999,
+      "originalPrice": 12999,
+      "discount": 31,
+      "image": "https://m.media-amazon.com/images/I/81hEMXaSbYL._AC_UF894,1000_QL80_.jpg"
+    },
+    {
+      "id": 42,
+      "brand": "Urban Ladder",
+      "name": "Computer Desk with Keyboard Tray",
+      "category": "Study Room",
+      "rating": 4.3,
+      "ratingCount": 197,
+      "price": 6999,
+      "originalPrice": 9999,
+      "discount": 30,
+      "image": "https://i0.wp.com/www.jin.net.in/wp-content/uploads/2022/05/kbt-08__1.jpg?fit=500%2C500&ssl=1"
+    },
+    {
+      "id": 43,
+      "brand": "Pepperfry Exclusives",
+      "name": "Wall Mounted Study Table",
+      "category": "Study Room",
+      "rating": 4.5,
+      "ratingCount": 234,
+      "price": 5999,
+      "originalPrice": 8999,
+      "discount": 33,
+      "image": "https://woodentwist.com/cdn/shop/products/Final_Honey_Open.jpg?v=1743259115"
+    },
+    {
+      "id": 44,
+      "brand": "Durian",
+      "name": "Study Chair with Ergonomic Design",
+      "category": "Study Room",
+      "rating": 4.2,
+      "ratingCount": 156,
+      "price": 4999,
+      "originalPrice": 7999,
+      "discount": 38,
+      "image": "https://cellbell.in/cdn/shop/files/CellbellCrownLuxuary1.png"
+    },
+    {
+      "id": 45,
+      "brand": "Godrej Interio",
+      "name": "Bookshelf with 5 Tiers",
+      "category": "Study Room",
+      "rating": 4.3,
+      "ratingCount": 145,
+      "price": 6999,
+      "originalPrice": 9999,
+      "discount": 30,
+      "image": "https://m.media-amazon.com/images/I/81uXi3PNX3L._AC_UF894,1000_QL80_.jpg"
+    },
+    {
+      "id": 46,
+      "brand": "Royaloak",
+      "name": "Kids Study Table with Chair",
+      "category": "Study Room",
+      "rating": 4.6,
+      "ratingCount": 289,
+      "price": 7999,
+      "originalPrice": 11999,
+      "discount": 33,
+      "image": "https://rforrabbit.com/cdn/shop/files/LittleGeniusWoodlandKidsStudyTable_1.jpg?v=1704186009"
+    },
+    {
+      "id": 47,
+      "brand": "Nilkamal",
+      "name": "L-Shaped Study Table",
+      "category": "Study Room",
+      "rating": 4.5,
+      "ratingCount": 187,
+      "price": 12999,
+      "originalPrice": 17999,
+      "discount": 28,
+      "image": "https://d3gq2merok8n5r.cloudfront.net/abhinav/ond-1634120396-Obfdc/ond-2022-1664872805-f0ijv/ho-1664873221-WxAY7/home-o-1669014369-uGFWX.jpg"
+    },
+    {
+      "id": 48,
+      "brand": "HomeTown",
+      "name": "Laptop Table with Mobile Stand",
+      "category": "Study Room",
+      "rating": 4.1,
+      "ratingCount": 289,
+      "price": 3999,
+      "originalPrice": 5999,
+      "discount": 33,
+      "image": "https://woodentwist.com/cdn/shop/products/FinalNewTable.jpg?v=1743266158"
+    }
+  ],
+  "cart": [
+    {
+      "id": "3ad0",
+      "productId": 17,
+      "brand": "Urban Ladder",
+      "name": "Ergonomic Office Chair with Lumbar Support",
+      "price": 8999,
+      "image": "https://images.unsplash.com/photo-1637762646936-29b68cd6670d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxvZmZpY2UlMjBjaGFpciUyMGRlc2t8ZW58MXx8fHwxNzY2MDg3MDkyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "quantity": 1
+    }
+  ],
+  "wishlist": [
+    {
+      "id": "69a0",
+      "productId": 2,
+      "brand": "Pepperfry",
+      "name": "Exclusive 3-Seater Velvet Sofa",
+      "price": 28999,
+      "image": "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=1080"
+    },
+    {
+      "id": "8a5f",
+      "productId": 3,
+      "brand": "Wooden Street",
+      "name": "Coffee Table with Glass Top",
+      "price": 5999,
+      "image": "https://images.unsplash.com/photo-1642657547271-722df15ce6d6?w=1080"
+    },
+    {
+      "id": "0473",
+      "productId": 7,
+      "brand": "Nilkamal",
+      "name": "Wooden Center Table with Shelf",
+      "price": 4999,
+      "image": "https://images.unsplash.com/photo-1532372576444-dda954194ad0?w=1080&h=1080&fit=crop"
+    }
+  ],
+  "heroSlides": [
+    {
+      "id": 1,
+      "badge": "New Collection - Discover Serenity",
+      "title": "Transform Your",
+      "highlight": "Living Space",
+      "subtitle": "Discover premium furniture collections that combine style, comfort, and quality at unbeatable prices.",
+      "image": "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&q=80&w=800"
+    },
+    {
+      "id": 2,
+      "badge": "Boost your productivity",
+      "title": "Elevate your",
+      "highlight": "Work Space",
+      "subtitle": "Office collections that combine style, comfort, and quality at unbeatable prices.",
+      "image": "https://images.unsplash.com/photo-1524758631624-e2822e304c36?q=80&w=1170"
+    },
+    {
+      "id": 3,
+      "badge": "Offer ends soon",
+      "title": "New Combos",
+      "highlight": "for you",
+      "subtitle": "Explore premium furniture collections that combine style, comfort, and quality.",
+      "image": "/images/hero_image.png"
+    }
+  ],
+  "features": [
+    {
+      "id": 1,
+      "icon": "truck",
+      "title": "Free Delivery",
+      "desc": "On orders above ₹2999"
+    },
+    {
+      "id": 2,
+      "icon": "shield-halved",
+      "title": "Secure Payment",
+      "desc": "100% secure transactions"
+    },
+    {
+      "id": 3,
+      "icon": "headset",
+      "title": "24/7 Support",
+      "desc": "Dedicated support team"
+    },
+    {
+      "id": 4,
+      "icon": "tag",
+      "title": "Best Prices",
+      "desc": "Guaranteed lowest prices"
+    }
+  ],
+  "categories": [
+    {
+      "id": 1,
+      "title": "Living Room",
+      "items": "500+ items",
+      "image": "https://images.unsplash.com/photo-1762529716272-b316f61502e7?q=80&w=1267",
+      "link": "/products/living-room"
+    },
+    {
+      "id": 2,
+      "title": "Bedroom",
+      "items": "450+ items",
+      "image": "https://images.unsplash.com/photo-1757417983938-2c2a931d41aa?q=80&w=687",
+      "link": "/products/bedroom"
+    },
+    {
+      "id": 3,
+      "title": "Dining",
+      "items": "300+ items",
+      "image": "https://images.unsplash.com/photo-1758565811095-1e12c414f125?q=80&w=700",
+      "link": "/products/dining"
+    },
+    {
+      "id": 4,
+      "title": "Office",
+      "items": "250+ items",
+      "image": "https://images.unsplash.com/photo-1762983870490-63e5ba07105b?q=80&w=735",
+      "link": "/products/office"
+    },
+    {
+      "id": 5,
+      "title": "Study",
+      "items": "200+ items",
+      "image": "https://images.pexels.com/photos/4144923/pexels-photo-4144923.jpeg",
+      "link": "/products/study"
+    },
+    {
+      "id": 6,
+      "title": "Outdoor",
+      "items": "150+ items",
+      "image": "https://images.unsplash.com/photo-1762184525547-fbe012d105d9?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "link": "/products/outdoor"
+    }
+  ],
+  "featuredProducts": [
+    {
+      "id": 1,
+      "name": "Modern L-Shape Sofa",
+      "price": "₹34,999",
+      "rating": "4.5",
+      "reviews": 234,
+      "discount": "30% OFF",
+      "image": "https://images.unsplash.com/photo-1759722668253-1767030ad9b2"
+    },
+    {
+      "id": 2,
+      "name": "Wooden Dining Table - 6 Seater",
+      "price": "₹28,999",
+      "rating": "4.7",
+      "reviews": 189,
+      "discount": "28% OFF",
+      "image": "https://images.unsplash.com/photo-1758977403438-1b8546560d31"
+    },
+    {
+      "id": 3,
+      "name": "King Size Bed with Storage",
+      "price": "₹32,999",
+      "rating": "4.6",
+      "reviews": 312,
+      "discount": "27% OFF",
+      "image": "https://images.unsplash.com/photo-1680503146454-04ac81a63550?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxiZWRyb29tJTIwZnVybml0dXJlJTIwYmVkfGVufDF8fHx8MTc2NjEyMTY1MXww&ixlib=rb-4.1.0&q=80&w=1080"
+    },
+    {
+      "id": 4,
+      "name": "Ergonomic Office Chair with Lumbar...",
+      "price": "₹8,999",
+      "rating": "4.4",
+      "reviews": 567,
+      "discount": "40% OFF",
+      "image": "https://images.unsplash.com/photo-1637762646936-29b68cd6670d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxvZmZpY2UlMjBjaGFpciUyMGRlc2t8ZW58MXx8fHwxNzY2MDg3MDkyfDA&ixlib=rb-4.1.0&q=80&w=1080"
+    }
+  ],
+  "carousels": [
+    {
+      "id": "all",
+      "slug": "all",
+      "slides": [
+        {
+          "video": "https://videos.pexels.com/video-files/9583764/9583764-uhd_2560_1440_25fps.mp4",
+          "category": "All Products",
+          "heading": "Comfort that feels like home",
+          "description": "Sofas crafted for modern living and timeless comfort.",
+          "buttonText": "Shop All Products"
+        },
+        {
+          "video": "https://videos.pexels.com/video-files/3627089/3627089-uhd_2732_1440_25fps.mp4",
+          "heading": "Green Sofa",
+          "description": "Women relaxing and working comfortably on a modern green sofa.",
+          "buttonText": "Shop Sofas"
+        },
+        {
+          "video": "https://videos.pexels.com/video-files/4231455/4231455-hd_1920_1080_25fps.mp4",
+          "heading": "Living Room Essentials",
+          "description": "Elegant TV units and furniture designed for modern living spaces.",
+          "buttonText": "Explore Collection"
+        }
+      ]
+    },
+    {
+      "id": "living-room",
+      "slug": "living-room",
+      "slides": [
+        {
+          "video": "https://videos.pexels.com/video-files/9583764/9583764-uhd_2560_1440_25fps.mp4",
+          "category": "Living Room",
+          "heading": "Comfort that feels like home",
+          "description": "Sofas crafted for modern living and timeless comfort.",
+          "buttonText": "Shop Living Room"
+        },
+        {
+          "video": "https://videos.pexels.com/video-files/3627089/3627089-uhd_2732_1440_25fps.mp4",
+          "heading": "Green Sofa",
+          "description": "Women relaxing and working comfortably on a modern green sofa.",
+          "buttonText": "Shop Sofas"
+        },
+        {
+          "video": "https://videos.pexels.com/video-files/4231455/4231455-hd_1920_1080_25fps.mp4",
+          "heading": "Living Room Essentials",
+          "description": "Elegant TV units and furniture designed for modern living spaces.",
+          "buttonText": "Explore Collection"
+        }
+      ]
+    },
+    {
+      "id": "bedroom",
+      "slug": "bedroom",
+      "slides": [
+        {
+          "video": "https://cdn.pixabay.com/video/2022/08/08/127112-737747526_large.mp4",
+          "category": "Bedroom",
+          "heading": "A Royal Comfort",
+          "description": "Beds crafted for modern living and timeless comfort.",
+          "buttonText": "Shop Bedroom"
+        },
+        {
+          "video": "https://www.pexels.com/download/video/7578550/",
+          "heading": "Beds",
+          "description": "For relaxing and working comfortably at home.",
+          "buttonText": "Shop Beds"
+        },
+        {
+          "video": "https://www.pexels.com/download/video/4505482/",
+          "heading": "Bedroom Essentials",
+          "description": "Elegant Bed units and furniture designed for modern living spaces.",
+          "buttonText": "Explore Collection"
+        }
+      ]
+    },
+    {
+      "id": "dining-room",
+      "slug": "dining-room",
+      "slides": [
+        {
+          "video": "https://www.pexels.com/download/video/6139296/",
+          "category": "Dining Room",
+          "heading": "Dine like royalty",
+          "description": "Dining furniture crafted for modern living and timeless comfort.",
+          "buttonText": "Shop Dining Room"
+        },
+        {
+          "video": "https://www.pexels.com/download/video/3773484/",
+          "heading": "Dining Tables",
+          "description": "For relaxing and dining comfortably at home.",
+          "buttonText": "Shop Dining Tables"
+        },
+        {
+          "video": "https://www.pexels.com/download/video/5814792/",
+          "heading": "Dining Essentials",
+          "description": "Elegant Table units and furniture designed for modern living spaces.",
+          "buttonText": "Explore Collection"
+        }
+      ]
+    },
+    {
+      "id": "study-room",
+      "slug": "study-room",
+      "slides": [
+        {
+          "video": "https://www.pexels.com/download/video/9568970/",
+          "category": "Study",
+          "heading": "A Royal Comfort",
+          "description": "Study crafted for modern living and timeless comfort.",
+          "buttonText": "Shop Study"
+        },
+        {
+          "video": "https://www.pexels.com/download/video/7777995/",
+          "heading": "Study Tables",
+          "description": "For relaxing and working comfortably at home.",
+          "buttonText": "Shop Study Tables"
+        },
+        {
+          "video": "https://www.pexels.com/download/video/4505482/",
+          "heading": "Study Essentials",
+          "description": "Elegant Table units and furniture designed for modern living spaces.",
+          "buttonText": "Explore Collection"
+        }
+      ]
+    },
+    {
+      "id": "office",
+      "slug": "office",
+      "slides": [
+        {
+          "video": "https://www.pexels.com/download/video/5717542/",
+          "category": "Office",
+          "heading": "Sit better, Work smarter",
+          "description": "Ergonomic office furniture designed for focus, comfort, and productivity.",
+          "buttonText": "Shop Office"
+        },
+        {
+          "video": "https://www.pexels.com/download/video/35402271/",
+          "heading": "Comfort that boosts productivity",
+          "description": "Thoughtfully designed desks and chairs for long, productive hours.",
+          "buttonText": "Upgrade Your Workspace"
+        },
+        {
+          "video": "https://www.pexels.com/download/video/5483203/",
+          "heading": "Where Comfort meets professionalism",
+          "description": "Premium furniture crafted for performance and style.",
+          "buttonText": "Explore Office Collection"
+        }
+      ]
+    },
+    {
+      "id": "outdoor",
+      "slug": "outdoor",
+      "slides": [
+        {
+          "video": "https://www.pexels.com/download/video/5437353/",
+          "category": "Outdoor",
+          "heading": "Live the outdoors in comfort",
+          "description": "Stylish outdoor furniture built to relax, unwind, and last.",
+          "buttonText": "Shop Outdoor"
+        },
+        {
+          "video": "https://www.pexels.com/download/video/2278036/",
+          "heading": "Where comfort meets nature",
+          "description": "Elegant outdoor furniture built to last and relax.",
+          "buttonText": "View Collection"
+        },
+        {
+          "video": "https://www.pexels.com/download/video/5498818/",
+          "heading": "Comfort under open skies",
+          "description": "Design for balconies, and outdoor moments.",
+          "buttonText": "Explore Outdoor Collection"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,143 @@
+<div class="cart-wrapper container">
+
+  <h2 class="cart-title mb-4">Shopping <span>Cart</span></h2>
+
+  <!-- ================= EMPTY CART STATE ================= -->
+  <div *ngIf="cartItems.length === 0" class="text-center py-5">
+
+    <h4 class="mb-3">Your cart is empty 🛒</h4>
+
+    <p class="text-muted mb-4">
+      Add products to view items in your cart.
+    </p>
+
+    <a routerLink="/" class="btn btn-orange">
+      Browse Products
+    </a>
+
+  </div>
+
+
+  <!-- ================= CART CONTENT ================= -->
+  <div *ngIf="cartItems.length > 0" class="row g-4">
+
+    <!-- LEFT -->
+    <div class="col-lg-8">
+      <div class="cart-box">
+
+        <div
+          class="cart-item d-flex align-items-start gap-3"
+          *ngFor="let item of cartItems; trackBy: trackByProductId"
+        >
+
+          <!-- Product Image -->
+          <img
+            [src]="item.image"
+            [alt]="item.name"
+            width="90"
+            height="90"
+            style="object-fit: cover;"
+          />
+
+          <div class="flex-grow-1">
+
+            <div class="item-title fw-semibold">
+              {{ item.name }}
+            </div>
+
+            <div class="text-muted">
+              {{ item.price | currency:'INR':'symbol-narrow':'1.0-0' }}
+            </div>
+
+            <div class="qty-box mt-2 d-flex align-items-center gap-3">
+
+              <div class="qty-controls d-flex align-items-center gap-2">
+                <button
+                  type="button"
+                  class="qty-btn"
+                  (click)="dec(item)">
+                  -
+                </button>
+
+                <span class="cart-quantity">
+                  {{ item.quantity }}
+                </span>
+
+                <button
+                  type="button"
+                  class="qty-btn"
+                  (click)="inc(item)">
+                  +
+                </button>
+              </div>
+
+              <button
+                type="button"
+                class="delete-btn"
+                (click)="remove(item)">
+                Remove
+              </button>
+
+            </div>
+          </div>
+
+          <div class="item-price fw-semibold">
+            {{ lineTotal(item) | currency:'INR':'symbol-narrow':'1.0-0' }}
+          </div>
+
+        </div>
+
+        <a routerLink="/" class="text-decoration-none text-muted">
+          ← Continue Shopping
+        </a>
+
+      </div>
+    </div>
+
+
+    <!-- RIGHT -->
+    <div class="col-lg-4">
+      <div class="summary-box">
+
+        <h5>Order <span>Summary</span></h5>
+
+        <div class="summary-row">
+          <span>Subtotal</span>
+          <strong>
+            {{ subtotal | currency:'INR':'symbol-narrow':'1.0-0' }}
+          </strong>
+        </div>
+
+        <div class="summary-row">
+          <span>Shipping</span>
+          <strong>Free</strong>
+        </div>
+
+        <div class="summary-row">
+          <span>Tax</span>
+          <strong>
+            {{ tax | currency:'INR':'symbol-narrow':'1.2-2' }}
+          </strong>
+        </div>
+
+        <div class="summary-row summary-total">
+          <span>Total</span>
+          <span>
+            {{ total | currency:'INR':'symbol-narrow':'1.2-2' }}
+          </span>
+        </div>
+
+        <button type="button" class="btn-orange w-100 mt-3">
+          Proceed to Checkout
+        </button>
+
+        <button type="button" class="btn-outline-orange w-100 mt-2">
+          Apply Promo Code
+        </button>
+
+      </div>
+    </div>
+
+  </div>
+
+</div>

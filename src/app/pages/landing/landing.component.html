@@ -1,0 +1,113 @@
+<header class="hero" style="margin-top: 12px">
+    <div class="container hero__container">
+        <div id="heroCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="3000">
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active"></button>
+                <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1"></button>
+                <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2"></button>
+            </div>
+            <div class="carousel-inner">
+                <div *ngFor="let slide of heroSlides; let i = index" class="carousel-item" [class.active]="i === 0">
+                    <div class="slide-bg"></div>
+                    <div class="carousel-overlay"></div>
+
+                    <div class="carousel-content-wrapper">
+                        <div class="container">
+                            <div class="container hero__container">
+                                <div class="hero__content">
+                                    <span class="hero__badge">{{ slide.badge }}</span>
+
+                                    <h1 class="hero__title">
+                                        {{ slide.title }}
+                                        <span class="highlight">{{ slide.highlight }}</span>
+                                    </h1>
+
+                                    <p class="hero__subtitle">{{ slide.subtitle }}</p>
+
+                                    <div class="hero__buttons">
+                                        <button class="btn btn-primary">
+                                            Shop Now <i class="fa-solid fa-chevron-right"></i>
+                                        </button>
+                                    </div>
+                                </div>
+
+                                <div class="hero__image">
+                                    <img [src]="slide.image" alt="Modern Interior" />
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</header>
+
+<section class="features">
+    <div class="container features__container">
+        <div *ngFor="let feature of features" class="feature-item">
+            <div class="feature-icon">
+                <i class="fa-solid fa-{{ feature.icon }}"></i>
+            </div>
+            <div class="feature-text">
+                <h3>{{ feature.title }}</h3>
+                <p>{{ feature.desc }}</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="categories container">
+    <div class="section-header">
+        <div>
+            <h2>Shop by Category</h2>
+            <p>Browse our wide range of furniture categories</p>
+        </div>
+        <!-- <a href="./pages/products.html" class="view-all">View All <i class="fa-solid fa-chevron-right"></i></a> -->
+        <a class="nav-link fw-medium nav-page" routerLink="/products" routerLinkActive="active">
+            View All <i class="fa-solid fa-chevron-right"></i>
+        </a>
+    </div>
+    <div class="categories__grid">
+        <a *ngFor="let cat of categories" class="category-card" [routerLink]="cat.link"
+            [attr.style]="'background-image: url(' + cat.image + ')'">
+            <div class="category-content">
+                <h3>{{ cat.title }}</h3>
+                <p>{{ cat.items }}</p>
+            </div>
+        </a>
+    </div>
+</section>
+
+<section class="products container">
+    <div class="section-header">
+        <div>
+            <h2>Featured Products</h2>
+            <p>Handpicked best sellers just for you</p>
+        </div>
+         <a class="nav-link fw-medium nav-page" routerLink="/products/all" routerLinkActive="active">
+            View All <i class="fa-solid fa-chevron-right"></i>
+        </a>
+    </div>
+    <div class="products__grid">
+        <div *ngFor="let product of featuredProducts" class="product-card">
+            <div class="product-card__image">
+                <span class="badge">{{ product.discount }}</span>
+                <button class="wishlist-btn">
+                    <i class="fa-regular fa-heart"></i>
+                </button>
+                <img [src]="product.image" alt="Product image" />
+            </div>
+
+            <div class="product-card__info">
+                <h3>{{ product.name }}</h3>
+                <div class="rating">
+                    <i class="fa-solid fa-star"></i>
+                    {{ product.rating }}
+                    <span>({{ product.reviews }})</span>
+                </div>
+                <div class="price">{{ product.price }}</div>
+            </div>
+        </div>
+    </div>
+</section>
